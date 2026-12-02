@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.25.0",
+          "buildVersion": "64",
+          "date": "2026-12-02T16:21:06Z",
+          "localizedDescription": "Waking the PC from sleep now unlocks the lock screen too: after Face ID, Denki types your saved password into it once, and asks you instead if that fails. Redeploy the relay and rerun the installer's User services step.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.25.0/Denki-1.25.0-unsigned.ipa",
+          "size": 4180626,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.24.0",
           "buildVersion": "63",
           "date": "2026-12-02T16:07:09Z",
