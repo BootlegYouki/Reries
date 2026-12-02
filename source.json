@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.22.0",
+          "buildVersion": "60",
+          "date": "2026-12-02T15:22:30Z",
+          "localizedDescription": "Turning the PC on with Denki now starts Sunshine as soon as you're logged in, so tapping to connect is quicker; nothing streams until you tap.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.22.0/Denki-1.22.0-unsigned.ipa",
+          "size": 4206136,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.21.1",
           "buildVersion": "59",
           "date": "2026-12-02T15:14:23Z",
