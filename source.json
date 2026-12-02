@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.24.0",
+          "buildVersion": "63",
+          "date": "2026-12-02T16:07:09Z",
+          "localizedDescription": "Removed the banner at the top of the screen, which hid behind the PC selector. With the updated PC installer, the PC reconnects to the relay right after boot and only sends shutdown and up notifications on a real shutdown or boot.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.24.0/Denki-1.24.0-unsigned.ipa",
+          "size": 4180210,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.23.1",
           "buildVersion": "62",
           "date": "2026-12-02T15:55:26Z",
