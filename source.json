@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.26.0",
+          "buildVersion": "65",
+          "date": "2026-12-02T16:37:12Z",
+          "localizedDescription": "Open Denki while your PC is locked or at the login screen and it asks for Face ID, then unlocks it, streaming or not. The status shows Locked or At the login screen with an Unlock with Face ID button.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.26.0/Denki-1.26.0-unsigned.ipa",
+          "size": 4258602,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.25.0",
           "buildVersion": "64",
           "date": "2026-12-02T16:21:06Z",
