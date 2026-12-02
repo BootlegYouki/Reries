@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.23.1",
+          "buildVersion": "62",
+          "date": "2026-12-02T15:55:26Z",
+          "localizedDescription": "Locking the phone while the PC boots no longer makes you type the password again. The pairing PIN goes over Tailscale only. With the updated PC installer, Sunshine starts as soon as your desktop is up after a Denki login.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.23.1/Denki-1.23.1-unsigned.ipa",
+          "size": 4256514,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.23.0",
           "buildVersion": "61",
           "date": "2026-12-02T15:40:04Z",
