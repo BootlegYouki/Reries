@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.28.0",
+          "buildVersion": "68",
+          "date": "2026-12-02T17:03:52Z",
+          "localizedDescription": "Live status: the wake relay pushes the PC going online or offline, locking, and the Pico getting a wake to the app the moment they happen, instead of the app asking every few seconds.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.28.0/Denki-1.28.0-unsigned.ipa",
+          "size": 4303554,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.27.0",
           "buildVersion": "67",
           "date": "2026-12-02T16:51:37Z",
