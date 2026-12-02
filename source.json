@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.21.1",
+          "buildVersion": "59",
+          "date": "2026-12-02T15:14:23Z",
+          "localizedDescription": "Fixed: switching to another saved PC just as the PC came up could send the password you typed early to the other PC.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.21.1/Denki-1.21.1-unsigned.ipa",
+          "size": 4205288,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.21.0",
           "buildVersion": "58",
           "date": "2026-12-02T15:10:52Z",
