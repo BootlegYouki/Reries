@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.20.1",
+          "buildVersion": "57",
+          "date": "2026-12-02T14:54:40Z",
+          "localizedDescription": "The screen stays square while the PC is off, offline or connecting, and only turns 16:9 once the stream is live. Waking now goes through the wake relay only; rerun the installer and update the Pico, and subscribe to <wake topic>-pc in ntfy for PC notifications.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.20.1/Denki-1.20.1-unsigned.ipa",
+          "size": 4139448,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.20.0",
           "buildVersion": "56",
           "date": "2026-11-25T06:50:58Z",
