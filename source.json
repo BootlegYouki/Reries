@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.21.0",
+          "buildVersion": "58",
+          "date": "2026-12-02T15:10:52Z",
+          "localizedDescription": "Type your login password right after swiping to turn the PC on: Denki holds it while the PC boots and logs you in once it reaches the login screen, so you can put the phone down.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.21.0/Denki-1.21.0-unsigned.ipa",
+          "size": 4205480,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.20.1",
           "buildVersion": "57",
           "date": "2026-12-02T14:54:40Z",
