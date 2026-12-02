@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.26.1",
+          "buildVersion": "66",
+          "date": "2026-12-02T16:40:49Z",
+          "localizedDescription": "Removed the Locked / At the login screen indicator under the PC's screen; Face ID still unlocks the PC automatically when you open Denki.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.26.1/Denki-1.26.1-unsigned.ipa",
+          "size": 4238666,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.26.0",
           "buildVersion": "65",
           "date": "2026-12-02T16:37:12Z",
