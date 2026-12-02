@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.27.0",
+          "buildVersion": "67",
+          "date": "2026-12-02T16:51:37Z",
+          "localizedDescription": "Lock the PC while Denki is open and it asks for Face ID within a few seconds to unlock it again, once per lock.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.27.0/Denki-1.27.0-unsigned.ipa",
+          "size": 4253210,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.26.1",
           "buildVersion": "66",
           "date": "2026-12-02T16:40:49Z",
