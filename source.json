@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.23.0",
+          "buildVersion": "61",
+          "date": "2026-12-02T15:40:04Z",
+          "localizedDescription": "Face ID logs you in after the first password login. Logging in, starting Sunshine and pairing now go through the wake relay with the password encrypted; the stream still uses Tailscale. Pulling down Notification Center no longer drops the typed password. Redeploy the relay and rerun the installer's User services step.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.23.0/Denki-1.23.0-unsigned.ipa",
+          "size": 4256922,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.22.0",
           "buildVersion": "60",
           "date": "2026-12-02T15:22:30Z",
