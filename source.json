@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.29.1",
+          "buildVersion": "70",
+          "date": "2026-12-03T03:46:06Z",
+          "localizedDescription": "The PC preview is now one still screenshot taken when Denki starts instead of updating live: no pulsing, about 60 KB of data per launch.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.29.1/Denki-1.29.1-unsigned.ipa",
+          "size": 4370714,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.29.0",
           "buildVersion": "69",
           "date": "2026-12-03T03:40:35Z",
