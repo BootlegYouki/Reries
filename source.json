@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.29.0",
+          "buildVersion": "69",
+          "date": "2026-12-03T03:40:35Z",
+          "localizedDescription": "Denki now shows a live, sharp screenshot of the PC instead of the blurred wallpaper while you're logged in, updated when the screen changes while the app is open. Rerun the installer's User services step.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.29.0/Denki-1.29.0-unsigned.ipa",
+          "size": 4370194,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.28.0",
           "buildVersion": "68",
           "date": "2026-12-02T17:03:52Z",
