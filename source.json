@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.30.5",
+          "buildVersion": "77",
+          "date": "2026-12-03T05:35:13Z",
+          "localizedDescription": "Updated the lamp app icon to white and yellow on a dark tile.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.30.5/Denki-1.30.5-unsigned.ipa",
+          "size": 4402302,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.30.4",
           "buildVersion": "76",
           "date": "2026-12-03T05:24:59Z",
