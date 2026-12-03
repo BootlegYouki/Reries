@@ -199,7 +199,7 @@
       "developerName": "BootlegYouki",
       "subtitle": "Turn your PC on and off",
       "localizedDescription": "Turn your PC on and off from your iPhone and see its CPU, memory and uptime. Needs the Denki daemon on the PC, Tailscale, and a Pico W on your home network to wake it. Connect by scanning the QR code the daemon shows.",
-      "iconURL": "https://raw.githubusercontent.com/BootlegYouki/Reries/master/icons/denki.png",
+      "iconURL": "https://raw.githubusercontent.com/BootlegYouki/Reries/master/icons/denki.png?v=2",
       "tintColor": "FFC53D",
       "category": "utilities",
       "versions": [
