@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.29.2",
+          "buildVersion": "71",
+          "date": "2026-12-03T03:47:51Z",
+          "localizedDescription": "While the PC is locked or at the login screen, the preview shows the wallpaper instead of the last screenshot; after unlocking, Denki takes one fresh screenshot.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.29.2/Denki-1.29.2-unsigned.ipa",
+          "size": 4370682,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.29.1",
           "buildVersion": "70",
           "date": "2026-12-03T03:46:06Z",
