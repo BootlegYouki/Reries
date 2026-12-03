@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.30.3",
+          "buildVersion": "75",
+          "date": "2026-12-03T05:20:11Z",
+          "localizedDescription": "New flat lamp app icon.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.30.3/Denki-1.30.3-unsigned.ipa",
+          "size": 4405348,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.30.2",
           "buildVersion": "74",
           "date": "2026-12-03T04:10:27Z",
