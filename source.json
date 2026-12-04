@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.30.6",
+          "buildVersion": "78",
+          "date": "2026-12-04T02:34:17Z",
+          "localizedDescription": "Native iOS 26 Liquid Glass app icon with layered shade and yellow bulb.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.30.6/Denki-1.30.6-unsigned.ipa",
+          "size": 6320467,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.30.5",
           "buildVersion": "77",
           "date": "2026-12-03T05:35:13Z",
