@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.31.0",
+          "buildVersion": "80",
+          "date": "2026-12-04T05:02:33Z",
+          "localizedDescription": "Set your PC's login password with the new key button and Denki logs in with Face ID. A swap button switches which monitor you stream, with portrait monitors shown upright. Streams connect faster, Denki opens to the QR scanner when no PC is saved, and an orange dot shows when only the relay can reach the PC. New launch screen, softer background and glass buttons. Removed the main-screen password box, clipboard buttons, Unpair and the latency number. A saved password is now only forgotten when it's wrong.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.31.0/Denki-1.31.0-unsigned.ipa",
+          "size": 6211335,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.30.6",
           "buildVersion": "78",
           "date": "2026-12-04T02:34:17Z",
