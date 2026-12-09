@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.31.4",
+          "buildVersion": "84",
+          "date": "2026-12-09T05:51:16Z",
+          "localizedDescription": "Tap the trackpad to left-click, double-tap to right-click, or hold and drag to select. Streamlined the remote controls and fixed shared keyboard text box sizing, stopped the keyboard from triggering Select All on open, and made the entire PC picker pill tappable.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.31.4/Denki-1.31.4-unsigned.ipa",
+          "size": 5745834,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.31.3",
           "buildVersion": "83",
           "date": "2026-12-04T15:21:54Z",
