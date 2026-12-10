@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.32.0",
+          "buildVersion": "86",
+          "date": "2026-12-10T15:21:04Z",
+          "localizedDescription": "Full-bleed Off and Starting Up screen, taller idle desktop preview with blurred background for both landscape and portrait monitors, stream disconnect button in the header, faster connect and monitor switching, aligned spring splash animation, and fixes for portrait corner radius, connect jump, and wrapped-text hyphens.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.32.0/Denki-1.32.0-unsigned.ipa",
+          "size": 5939130,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.31.5",
           "buildVersion": "85",
           "date": "2026-12-10T02:53:00Z",
