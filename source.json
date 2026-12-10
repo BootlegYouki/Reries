@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.31.5",
+          "buildVersion": "85",
+          "date": "2026-12-10T02:53:00Z",
+          "localizedDescription": "PC controls and status now use Cloudflare, including sleep, PC login, Orca launch, and monitor switching. The remote desktop and textbox use Tailscale. Orca launch and monitor switching require the updated PC daemon and Cloudflare relay.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.31.5/Denki-1.31.5-unsigned.ipa",
+          "size": 5719482,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.31.4",
           "buildVersion": "84",
           "date": "2026-12-09T05:51:16Z",
