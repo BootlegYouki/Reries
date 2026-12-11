@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.32.1",
+          "buildVersion": "87",
+          "date": "2026-12-11T06:58:38Z",
+          "localizedDescription": "Cleaner Off state showing your sharp darkened monochrome wallpaper inside the same tall display frame with no extra text while off, plus full-resolution wallpaper delivery from the PC daemon.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.32.1/Denki-1.32.1-unsigned.ipa",
+          "size": 5913258,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.32.0",
           "buildVersion": "86",
           "date": "2026-12-10T15:21:04Z",
