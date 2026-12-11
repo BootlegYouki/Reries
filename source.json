@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.33.1",
+          "buildVersion": "89",
+          "date": "2026-12-11T09:33:13Z",
+          "localizedDescription": "The power slider springs back with an error haptic and a message when the iPhone is offline. After a wake, Face ID waits until the PC comes online and needs your saved password. Orca shows its spinner inside its button, and startup and shutdown text stay off the PC preview.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.33.1/Denki-1.33.1-unsigned.ipa",
+          "size": 6167049,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.33.0",
           "buildVersion": "88",
           "date": "2026-12-11T07:57:53Z",
