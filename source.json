@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.33.0",
+          "buildVersion": "88",
+          "date": "2026-12-11T07:57:53Z",
+          "localizedDescription": "Full-screen landscape streaming when rotating your iPhone sideways during a stream, 2-finger hold to reveal minimal Keyboard and Disconnect buttons, landscape keyboard overlay with centered special keys, and cleaner Sleep and Switch Monitor icons.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.33.0/Denki-1.33.0-unsigned.ipa",
+          "size": 6160273,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.32.1",
           "buildVersion": "87",
           "date": "2026-12-11T06:58:38Z",
