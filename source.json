@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.33.2",
+          "buildVersion": "90",
+          "date": "2026-12-12T11:48:25Z",
+          "localizedDescription": "Denki retries while Sunshine starts. Remote streaming uses less data on cellular or metered connections, and the preview resizes as you pinch in portrait.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.33.2/Denki-1.33.2-unsigned.ipa",
+          "size": 6191585,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.33.1",
           "buildVersion": "89",
           "date": "2026-12-11T09:33:13Z",
