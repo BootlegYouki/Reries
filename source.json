@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.36.5",
+          "buildVersion": "98",
+          "date": "2026-12-19T15:00:16Z",
+          "localizedDescription": "The workspace bar brings back the native iOS glass selection from 1.36.3 and hides the gray track behind the numbers.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.36.5/Denki-1.36.5-unsigned.ipa",
+          "size": 7775065,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.36.4",
           "buildVersion": "97",
           "date": "2026-12-19T14:56:42Z",
