@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.36.6",
+          "buildVersion": "99",
+          "date": "2026-12-19T15:04:50Z",
+          "localizedDescription": "The glass highlight around the active workspace now adjusts to the width of each number slot for a rounder shape.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.36.6/Denki-1.36.6-unsigned.ipa",
+          "size": 7774153,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.36.5",
           "buildVersion": "98",
           "date": "2026-12-19T15:00:16Z",
