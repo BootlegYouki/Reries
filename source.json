@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.36.1",
+          "buildVersion": "94",
+          "date": "2026-12-19T07:57:09Z",
+          "localizedDescription": "Brought back the expanding keyboard bar animation when tapping the keyboard button, with a slightly quicker handoff.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.36.1/Denki-1.36.1-unsigned.ipa",
+          "size": 7808297,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.36.0",
           "buildVersion": "93",
           "date": "2026-12-19T07:48:13Z",
