@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.36.8",
+          "buildVersion": "101",
+          "date": "2026-12-19T15:20:56Z",
+          "localizedDescription": "The power button expands to the left to reveal Sleep, Orca, and Shut Down. The workspace bar resizes as the controls open and close.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.36.8/Denki-1.36.8-unsigned.ipa",
+          "size": 7703834,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.36.7",
           "buildVersion": "100",
           "date": "2026-12-19T15:16:12Z",
