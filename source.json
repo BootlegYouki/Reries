@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.36.9",
+          "buildVersion": "102",
+          "date": "2026-12-19T15:26:23Z",
+          "localizedDescription": "The workspace bar resizes in sync with the power controls. All four buttons now have even spacing, including the close button.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.36.9/Denki-1.36.9-unsigned.ipa",
+          "size": 7738794,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.36.8",
           "buildVersion": "101",
           "date": "2026-12-19T15:20:56Z",
