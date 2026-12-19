@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.37.4",
+          "buildVersion": "107",
+          "date": "2026-12-19T16:03:11Z",
+          "localizedDescription": "Copy to iPhone can now use the focused app’s Copy shortcut when the PC does not report highlighted text. This fallback needs the updated PC daemon and can change the PC clipboard. All dock modes slide vertically, and the iPhone and desktop choices fade in and out.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.37.4/Denki-1.37.4-unsigned.ipa",
+          "size": 7751058,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.37.3",
           "buildVersion": "106",
           "date": "2026-12-19T15:57:46Z",
