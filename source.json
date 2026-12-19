@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.37.5",
+          "buildVersion": "108",
+          "date": "2026-12-19T16:04:23Z",
+          "localizedDescription": "Clipboard now shows Select All, Copy, and Paste as text. Tap Copy or Paste to choose iPhone or Desktop. Swipe right across the choices to go back.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.37.5/Denki-1.37.5-unsigned.ipa",
+          "size": 7786826,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.37.4",
           "buildVersion": "107",
           "date": "2026-12-19T16:03:11Z",
