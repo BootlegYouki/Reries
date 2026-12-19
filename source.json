@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.34.0",
+          "buildVersion": "91",
+          "date": "2026-12-19T02:04:28Z",
+          "localizedDescription": "Denki copies less video data in memory while showing your PC screen. An experimental streaming engine processes video alongside the current player and checks mouse and keyboard input before sending it once.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.34.0/Denki-1.34.0-unsigned.ipa",
+          "size": 6588353,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.33.2",
           "buildVersion": "90",
           "date": "2026-12-12T11:48:25Z",
