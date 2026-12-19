@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.36.0",
+          "buildVersion": "93",
+          "date": "2026-12-19T07:48:13Z",
+          "localizedDescription": "Switch PC workspaces directly from the bottom bar with wider tap targets and no dot clutter, open the keyboard immediately without waiting for the bar to expand, and fixed Hyprland workspace switching.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.36.0/Denki-1.36.0-unsigned.ipa",
+          "size": 7742345,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.35.0",
           "buildVersion": "92",
           "date": "2026-12-19T07:05:10Z",
