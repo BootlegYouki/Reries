@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.37.3",
+          "buildVersion": "106",
+          "date": "2026-12-19T15:57:46Z",
+          "localizedDescription": "During a stream, switch the dock to Clipboard for Select All, Copy, and Paste. Choose the iPhone or desktop icon to copy to or paste from that device. Phone paste types plain text into the focused PC app. Removed the separate copy button.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.37.3/Denki-1.37.3-unsigned.ipa",
+          "size": 7747882,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.37.2",
           "buildVersion": "105",
           "date": "2026-12-19T15:48:29Z",
