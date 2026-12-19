@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.37.1",
+          "buildVersion": "104",
+          "date": "2026-12-19T15:39:12Z",
+          "localizedDescription": "Power Controls is now the default. Denki remembers your dock mode until you switch it, even after using a control, opening the keyboard, or restarting the app.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.37.1/Denki-1.37.1-unsigned.ipa",
+          "size": 7812002,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.37.0",
           "buildVersion": "103",
           "date": "2026-12-19T15:33:52Z",
