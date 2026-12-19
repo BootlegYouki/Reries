@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.37.2",
+          "buildVersion": "105",
+          "date": "2026-12-19T15:48:29Z",
+          "localizedDescription": "The center dock slides again when you switch modes. Removed Lock and evenly spaced Sleep, Orca, Restart, and Shut Down.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.37.2/Denki-1.37.2-unsigned.ipa",
+          "size": 7803002,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.37.1",
           "buildVersion": "104",
           "date": "2026-12-19T15:39:12Z",
