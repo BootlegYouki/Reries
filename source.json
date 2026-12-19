@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.37.7",
+          "buildVersion": "110",
+          "date": "2026-12-19T16:14:16Z",
+          "localizedDescription": "Drag the iPhone and Desktop choices to the right to reveal Select, Copy, and Paste. The dock follows your finger, so you can slide back before letting go.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.37.7/Denki-1.37.7-unsigned.ipa",
+          "size": 7802562,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.37.6",
           "buildVersion": "109",
           "date": "2026-12-19T16:09:29Z",
