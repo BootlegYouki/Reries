@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.36.4",
+          "buildVersion": "97",
+          "date": "2026-12-19T14:56:42Z",
+          "localizedDescription": "The gray track behind the workspace numbers is gone. Tap a number or drag the glass lens and lift your finger to switch workspaces.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.36.4/Denki-1.36.4-unsigned.ipa",
+          "size": 7813305,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.36.3",
           "buildVersion": "96",
           "date": "2026-12-19T14:49:17Z",
