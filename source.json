@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.37.0",
+          "buildVersion": "103",
+          "date": "2026-12-19T15:33:52Z",
+          "localizedDescription": "Tap the right dock button to switch between Workspaces and Power Controls, or hold it to choose a mode. The center bar stays the same size. Power Controls now includes Lock and Restart alongside Sleep, Orca, and Shut Down.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.37.0/Denki-1.37.0-unsigned.ipa",
+          "size": 7809530,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.36.9",
           "buildVersion": "102",
           "date": "2026-12-19T15:26:23Z",
