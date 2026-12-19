@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.37.8",
+          "buildVersion": "111",
+          "date": "2026-12-19T16:22:49Z",
+          "localizedDescription": "Turn On stays in the center of the dock while the PC is off. The keyboard and mode buttons stay in place, and the dock shows startup progress until your saved mode returns.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.37.8/Denki-1.37.8-unsigned.ipa",
+          "size": 7794282,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.37.7",
           "buildVersion": "110",
           "date": "2026-12-19T16:14:16Z",
