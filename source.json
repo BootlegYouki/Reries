@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.36.3",
+          "buildVersion": "96",
+          "date": "2026-12-19T14:49:17Z",
+          "localizedDescription": "Slide between workspaces or tap a number to switch. Liquid Glass now spans the entire workspace bar.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.36.3/Denki-1.36.3-unsigned.ipa",
+          "size": 7790937,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.36.2",
           "buildVersion": "95",
           "date": "2026-12-19T14:45:12Z",
