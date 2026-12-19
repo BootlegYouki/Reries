@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.37.6",
+          "buildVersion": "109",
+          "date": "2026-12-19T16:09:29Z",
+          "localizedDescription": "The Clipboard dock now says Select. Copy and Paste slide left to show iPhone and Desktop. Swipe right to go back. The updated PC daemon also fixes copying from apps that briefly clear the clipboard, including Orca.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.37.6/Denki-1.37.6-unsigned.ipa",
+          "size": 7787010,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.37.5",
           "buildVersion": "108",
           "date": "2026-12-19T16:04:23Z",
