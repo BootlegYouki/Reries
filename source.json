@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.37.9",
+          "buildVersion": "112",
+          "date": "2026-12-19T16:27:41Z",
+          "localizedDescription": "Moved offline connection error toasts into the top header so the bottom dock stays clear.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.37.9/Denki-1.37.9-unsigned.ipa",
+          "size": 7868314,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.37.8",
           "buildVersion": "111",
           "date": "2026-12-19T16:22:49Z",
