@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.36.2",
+          "buildVersion": "95",
+          "date": "2026-12-19T14:45:12Z",
+          "localizedDescription": "The active workspace now has a tinted Liquid Glass highlight that moves as you switch workspaces. The compact button uses the same tint.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.36.2/Denki-1.36.2-unsigned.ipa",
+          "size": 7808377,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.36.1",
           "buildVersion": "94",
           "date": "2026-12-19T07:57:09Z",
