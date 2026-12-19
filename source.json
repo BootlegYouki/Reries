@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.36.7",
+          "buildVersion": "100",
+          "date": "2026-12-19T15:16:12Z",
+          "localizedDescription": "The workspace bar now narrows when power or copy controls appear. Swipe along the bar to reach other workspaces when space is tight.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.36.7/Denki-1.36.7-unsigned.ipa",
+          "size": 7783978,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.36.6",
           "buildVersion": "99",
           "date": "2026-12-19T15:04:50Z",
