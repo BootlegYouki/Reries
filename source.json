@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.37.10",
+          "buildVersion": "113",
+          "date": "2026-12-20T07:41:24Z",
+          "localizedDescription": "Hold Sleep, Orca, Restart, or Power Off to activate it. Restart and Power Off run immediately after the hold. Dock modes slide upward and a short right swipe returns from clipboard options.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.37.10/Denki-1.37.10-unsigned.ipa",
+          "size": 7855827,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.37.9",
           "buildVersion": "112",
           "date": "2026-12-19T16:27:41Z",
