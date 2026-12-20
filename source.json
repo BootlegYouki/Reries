@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.37.11",
+          "buildVersion": "114",
+          "date": "2026-12-20T15:56:13Z",
+          "localizedDescription": "Denki now targets 1 Mbps at 30 fps on cellular and metered connections, down from 2 Mbps. Standard Wi-Fi stays at 5 Mbps and 60 fps.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v1.37.11/Denki-1.37.11-unsigned.ipa",
+          "size": 7855827,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.37.10",
           "buildVersion": "113",
           "date": "2026-12-20T07:41:24Z",
