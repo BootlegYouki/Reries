@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.0.0",
+          "buildVersion": "115",
+          "date": "2026-12-21T08:45:15Z",
+          "localizedDescription": "Pinch and pan more smoothly, check notifications without ending your stream, and automatically try to reconnect after switching apps. Search PC apps from the dock and skip five seconds forward or back in videos. Update the PC software separately for the new controls and desktop connection alerts.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v2.0.0/Denki-2.0.0-unsigned.ipa",
+          "size": 8380849,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.37.11",
           "buildVersion": "114",
           "date": "2026-12-20T15:56:13Z",
