@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.2.0",
+          "buildVersion": "117",
+          "date": "2026-12-22T06:34:41Z",
+          "localizedDescription": "Tap directly on the streamed PC screen to click at that spot in portrait, landscape, or while zoomed in with zero tap delay; new split Mouse bar as the default streaming dock (tap to click, hold left to drag and auto-open Copy/Paste); two-finger hold toggle for landscape controls; automatic Genshin Impact Game Mode switching with HUD detection and direct touch cursor mode.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v2.2.0/Denki-2.2.0-unsigned.ipa",
+          "size": 9025289,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.1.0",
           "buildVersion": "116",
           "date": "2026-12-21T16:09:44Z",
