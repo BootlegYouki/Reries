@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.3.1",
+          "buildVersion": "119",
+          "date": "2026-12-23T15:31:00Z",
+          "localizedDescription": "Upgraded PC host streaming to in-process hardware HEVC with static-frame skipping (VFR), instant glitch recovery, and 60fps active bursts on cellular while keeping data usage tight. Removed the Video controls bar and background media playback tracking.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v2.3.1/Denki-2.3.1-unsigned.ipa",
+          "size": 9098785,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.3.0",
           "buildVersion": "118",
           "date": "2026-12-23T11:52:11Z",
