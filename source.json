@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.3.0",
+          "buildVersion": "118",
+          "date": "2026-12-23T11:52:11Z",
+          "localizedDescription": "Lower-latency 1080p 60fps Wi-Fi streaming with automatic 720p 24fps cellular data saver, top-bar Scroll Mode toggle with momentum, live Genshin Impact Skill and Burst cooldown timers with white Burst glow, unified frosted glass dock with nested Liquid Glass buttons and Scale + Blur Dissolve transitions, F1–F12 function keys, instant event-driven desktop sync, and wallpaper-only idle preview.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v2.3.0/Denki-2.3.0-unsigned.ipa",
+          "size": 9231897,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.2.0",
           "buildVersion": "117",
           "date": "2026-12-22T06:34:41Z",
