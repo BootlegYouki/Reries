@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.4.4",
+          "buildVersion": "124",
+          "date": "2026-12-24T07:22:03Z",
+          "localizedDescription": "The typing bar, app search bar, and search results now float directly on top of the stream right above the iOS keyboard with no extra dark gap underneath.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v2.4.4/Denki-2.4.4-unsigned.ipa",
+          "size": 9134633,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.4.3",
           "buildVersion": "123",
           "date": "2026-12-24T07:16:06Z",
