@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.4.0",
+          "buildVersion": "120",
+          "date": "2026-12-24T02:47:49Z",
+          "localizedDescription": "Smoother, lower-latency streaming with zero-copy PC capture, automatic bitrate adjustment, and instant glitch recovery; pinch-to-zoom and a Chat button in Genshin Game Mode; reliable tapping in Genshin chat without holding Alt on auto-hide; portrait zoom behind the glass bars; and clearer standalone Liquid Glass dock pills.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v2.4.0/Denki-2.4.0-unsigned.ipa",
+          "size": 9160065,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.3.1",
           "buildVersion": "119",
           "date": "2026-12-23T15:31:00Z",
