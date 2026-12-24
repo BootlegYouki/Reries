@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.5.5",
+          "buildVersion": "131",
+          "date": "2026-12-24T14:35:42Z",
+          "localizedDescription": "Genshin mode: updated the Drop button icon in climbing mode to match Jump.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v2.5.5/Denki-2.5.5-unsigned.ipa",
+          "size": 9136289,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.5.4",
           "buildVersion": "130",
           "date": "2026-12-24T14:25:43Z",
