@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.5.1",
+          "buildVersion": "127",
+          "date": "2026-12-24T10:11:15Z",
+          "localizedDescription": "Genshin mode: the chat button moved to the bottom-left corner, out of the top bar.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v2.5.1/Denki-2.5.1-unsigned.ipa",
+          "size": 9136081,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.5.0",
           "buildVersion": "126",
           "date": "2026-12-24T10:04:30Z",
