@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.5.7",
+          "buildVersion": "133",
+          "date": "2026-12-24T14:55:25Z",
+          "localizedDescription": "Bow aim keeps the controller visible while Attack is held, including during menu key events.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v2.5.7/Denki-2.5.7-unsigned.ipa",
+          "size": 9136289,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.5.6",
           "buildVersion": "132",
           "date": "2026-12-24T14:38:56Z",
