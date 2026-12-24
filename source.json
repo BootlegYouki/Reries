@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.5.0",
+          "buildVersion": "126",
+          "date": "2026-12-24T10:04:30Z",
+          "localizedDescription": "Genshin mode: while holding attack or skill, slide the same finger to aim, so bow aiming and hold-skill aiming work without letting go.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v2.5.0/Denki-2.5.0-unsigned.ipa",
+          "size": 9136081,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.4.5",
           "buildVersion": "125",
           "date": "2026-12-24T07:35:28Z",
