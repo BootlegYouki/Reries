@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.4.1",
+          "buildVersion": "121",
+          "date": "2026-12-24T06:34:12Z",
+          "localizedDescription": "Fixed the freeze when tapping the keyboard right after launching the app, and enabled the dock cycle button whenever your PC is online so you can launch apps and switch workspaces before connecting to the stream.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v2.4.1/Denki-2.4.1-unsigned.ipa",
+          "size": 9162513,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.4.0",
           "buildVersion": "120",
           "date": "2026-12-24T02:47:49Z",
