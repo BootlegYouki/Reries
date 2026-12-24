@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.5.8",
+          "buildVersion": "134",
+          "date": "2026-12-24T15:17:05Z",
+          "localizedDescription": "The climbing Drop icon is smaller to match Jump; bow aim and climb HUD detection are improved.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v2.5.8/Denki-2.5.8-unsigned.ipa",
+          "size": 9136289,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.5.7",
           "buildVersion": "133",
           "date": "2026-12-24T14:55:25Z",
