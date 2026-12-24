@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.4.5",
+          "buildVersion": "125",
+          "date": "2026-12-24T07:35:28Z",
+          "localizedDescription": "Added breathing room below the App Search bar so it no longer sits flush against the iOS keyboard.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v2.4.5/Denki-2.4.5-unsigned.ipa",
+          "size": 9134633,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.4.4",
           "buildVersion": "124",
           "date": "2026-12-24T07:22:03Z",
