@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.4.3",
+          "buildVersion": "123",
+          "date": "2026-12-24T07:16:06Z",
+          "localizedDescription": "Removed the keyboard-down button in favor of tapping outside to dismiss the keyboard, and fixed the stream container shifting down when switching between PC Keyboard and App Search.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v2.4.3/Denki-2.4.3-unsigned.ipa",
+          "size": 9134633,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.4.2",
           "buildVersion": "122",
           "date": "2026-12-24T07:10:11Z",
