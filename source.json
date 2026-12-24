@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.5.6",
+          "buildVersion": "132",
+          "date": "2026-12-24T14:38:56Z",
+          "localizedDescription": "Genshin mode: matched the climbing Drop icon size to the Jump icon.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v2.5.6/Denki-2.5.6-unsigned.ipa",
+          "size": 9136289,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.5.5",
           "buildVersion": "131",
           "date": "2026-12-24T14:35:42Z",
