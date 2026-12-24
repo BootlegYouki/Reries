@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.4.2",
+          "buildVersion": "122",
+          "date": "2026-12-24T07:10:11Z",
+          "localizedDescription": "Moved the Scroll mode toggle to the bottom-left of the dock, unified Keyboard and App Search into one bar with an icon-only mode switcher on the left, and kept tap-to-cycle (hold for menu) on the dock button.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v2.4.2/Denki-2.4.2-unsigned.ipa",
+          "size": 9153025,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.4.1",
           "buildVersion": "121",
           "date": "2026-12-24T06:34:12Z",
