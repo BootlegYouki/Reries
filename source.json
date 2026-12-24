@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.5.4",
+          "buildVersion": "130",
+          "date": "2026-12-24T14:25:43Z",
+          "localizedDescription": "Genshin mode: when climbing, the controller swaps to Jump and Drop (X) and hides combat buttons.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v2.5.4/Denki-2.5.4-unsigned.ipa",
+          "size": 9136289,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.5.3",
           "buildVersion": "129",
           "date": "2026-12-24T12:26:27Z",
