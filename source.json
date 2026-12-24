@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.5.3",
+          "buildVersion": "129",
+          "date": "2026-12-24T12:26:27Z",
+          "localizedDescription": "Doubled the Wi-Fi stream bitrate from 8 Mbps to 16 Mbps for a sharper picture.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v2.5.3/Denki-2.5.3-unsigned.ipa",
+          "size": 9136081,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.5.2",
           "buildVersion": "128",
           "date": "2026-12-24T10:49:57Z",
