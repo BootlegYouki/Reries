@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.6.0",
+          "buildVersion": "135",
+          "date": "2026-12-26T09:30:24Z",
+          "localizedDescription": "Added System Tray dock, Genshin Impact virtual display with ultrawide HUD detection, unified Copy and Paste, and hold-F rapid-collect in Genshin Game Mode. Removed unused Gamepad mode, layout editor, and leftover party-burst code.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v2.6.0/Denki-2.6.0-unsigned.ipa",
+          "size": 9492329,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.5.8",
           "buildVersion": "134",
           "date": "2026-12-24T15:17:05Z",
