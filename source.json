@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.6.1",
+          "buildVersion": "136",
+          "date": "2026-12-26T15:55:18Z",
+          "localizedDescription": "Single-tap Keyboard mode with a quick Keyboard/App Search toggle on the left, Super/Fn/Ctrl/Shift/Esc/Alt moved above the typing bar, and login password popup shown only when missing or incorrect.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v2.6.1/Denki-2.6.1-unsigned.ipa",
+          "size": 9571465,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.6.0",
           "buildVersion": "135",
           "date": "2026-12-26T09:30:24Z",
