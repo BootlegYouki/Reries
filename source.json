@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.7.7",
+          "buildVersion": "145",
+          "date": "2026-12-27T16:17:08Z",
+          "localizedDescription": "Fixed virtual display settings while streaming (opens reliably, stays open during live resizes, and doesn't snap landscape back to portrait) and fixed hiding controls so the settings button hides with the rest of the HUD.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v2.7.7/Denki-2.7.7-unsigned.ipa",
+          "size": 9993945,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.7.6",
           "buildVersion": "144",
           "date": "2026-12-27T15:35:55Z",
