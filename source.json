@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.7.5",
+          "buildVersion": "143",
+          "date": "2026-12-27T15:08:46Z",
+          "localizedDescription": "Virtual Display status now follows the monitor the PC is actually using, and the landscape stream controls include Virtual Display settings while the desktop Virtual Display is active.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v2.7.5/Denki-2.7.5-unsigned.ipa",
+          "size": 9954721,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.7.4",
           "buildVersion": "142",
           "date": "2026-12-27T14:51:02Z",
