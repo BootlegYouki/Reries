@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.6.2",
+          "buildVersion": "137",
+          "date": "2026-12-27T11:24:11Z",
+          "localizedDescription": "Much clearer cellular streaming at native 1080p with full-range color and automatic text sharpening when you stop scrolling. Uses less mobile data by pausing video when the screen is still, removing periodic keyframe spikes, stopping cellular packet-loss stutter loops, and smoothly adapting between Wi-Fi and cellular.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v2.6.2/Denki-2.6.2-unsigned.ipa",
+          "size": 9577841,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.6.1",
           "buildVersion": "136",
           "date": "2026-12-26T15:55:18Z",
