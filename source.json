@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.7.4",
+          "buildVersion": "142",
+          "date": "2026-12-27T14:51:02Z",
+          "localizedDescription": "Virtual Display settings appear only while a Virtual Display is active. The editor puts Orientation above the preview and a Liquid Glass slider below it; changes resize the display on the PC live.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v2.7.4/Denki-2.7.4-unsigned.ipa",
+          "size": 9960209,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.7.3",
           "buildVersion": "141",
           "date": "2026-12-27T13:56:55Z",
