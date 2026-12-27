@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.7.1",
+          "buildVersion": "139",
+          "date": "2026-12-27T11:54:41Z",
+          "localizedDescription": "Phone-aspect portrait Virtual Display now streams truly full-screen edge-to-edge with no container or borders. Hold with two fingers anywhere to hide or show the floating top bar and bottom dock.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v2.7.1/Denki-2.7.1-unsigned.ipa",
+          "size": 9983953,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.7.0",
           "buildVersion": "138",
           "date": "2026-12-27T11:48:15Z",
