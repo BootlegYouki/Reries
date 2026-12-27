@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.7.0",
+          "buildVersion": "138",
+          "date": "2026-12-27T11:48:15Z",
+          "localizedDescription": "Added a customizable 1080p-equivalent Virtual Display with Phone, 16:9, 16:10, 3:2, 4:3, 21:9, 1:1, and custom aspect ratios, portrait and landscape orientation switching, and live resizing without losing open windows. Genshin Impact virtual display now launches much faster (~5.5 seconds instead of ~20 seconds) and connects as soon as the window appears.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v2.7.0/Denki-2.7.0-unsigned.ipa",
+          "size": 9942049,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.6.2",
           "buildVersion": "137",
           "date": "2026-12-27T11:24:11Z",
