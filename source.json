@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.7.3",
+          "buildVersion": "141",
+          "date": "2026-12-27T13:56:55Z",
+          "localizedDescription": "Moved Virtual Display customization into a Settings button beside the Display button, and rebuilt the editor as a minimalist Liquid Glass pinch-to-resize canvas between 1:1 and Phone aspect ratio with magnetic snapping and Portrait / Landscape toggle.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v2.7.3/Denki-2.7.3-unsigned.ipa",
+          "size": 9974713,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.7.2",
           "buildVersion": "140",
           "date": "2026-12-27T12:00:30Z",
