@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.7.2",
+          "buildVersion": "140",
+          "date": "2026-12-27T12:00:30Z",
+          "localizedDescription": "Selecting Genshin Impact in the Virtual Display menu now enters the stream automatically as soon as the game finishes loading.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v2.7.2/Denki-2.7.2-unsigned.ipa",
+          "size": 9984377,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.7.1",
           "buildVersion": "139",
           "date": "2026-12-27T11:54:41Z",
