@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.7.6",
+          "buildVersion": "144",
+          "date": "2026-12-27T15:35:55Z",
+          "localizedDescription": "Virtual Display settings open directly from the active stream, remain reachable in full-screen mode, and resize the PC when the slider drag ends.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v2.7.6/Denki-2.7.6-unsigned.ipa",
+          "size": 10012993,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.7.5",
           "buildVersion": "143",
           "date": "2026-12-27T15:08:46Z",
