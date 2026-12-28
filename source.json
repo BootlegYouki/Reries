@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.7.10",
+          "buildVersion": "148",
+          "date": "2026-12-28T00:46:42Z",
+          "localizedDescription": "Fixed the top-left PC name pill wrapping vertically when all four top-right buttons are shown while streaming.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v2.7.10/Denki-2.7.10-unsigned.ipa",
+          "size": 9937146,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.7.9",
           "buildVersion": "147",
           "date": "2026-12-28T00:31:29Z",
