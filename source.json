@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.7.8",
+          "buildVersion": "146",
+          "date": "2026-12-28T00:26:22Z",
+          "localizedDescription": "Removed auto-rotate in favor of a manual rotate button beside the screen button and in the landscape bar, restored the landscape-only controller mode toggle, and added a bottom-right X button to exit controller mode.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v2.7.8/Denki-2.7.8-unsigned.ipa",
+          "size": 9916025,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.7.7",
           "buildVersion": "145",
           "date": "2026-12-27T16:17:08Z",
