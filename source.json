@@ -204,6 +204,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.7.9",
+          "buildVersion": "147",
+          "date": "2026-12-28T00:31:29Z",
+          "localizedDescription": "Moved the landscape controller mode button to the top-left corner of the HUD.",
+          "downloadURL": "https://github.com/BootlegYouki/Reries/releases/download/denki-v2.7.9/Denki-2.7.9-unsigned.ipa",
+          "size": 9915817,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.7.8",
           "buildVersion": "146",
           "date": "2026-12-28T00:26:22Z",
